@@ -53,25 +53,25 @@
     <p class="eyebrow">Sprint 1 · Normalfall</p>
     <h1>Ein Lieferschein.<br>Eine Zeile in der Tabelle.</h1>
     <p class="goal">Wir lesen ein PDF mit n8n aus und übertragen seine Angaben als eine Tabellenzeile.</p>
-    <p class="note">Sollbild für den Aufbau · noch kein getesteter Workflow. Alle gezeigten Belegdaten sind erfundene Übungsdaten.</p>
+    <p class="note">Getestet ist bisher nur der PDF-Eingang. Alles danach ist Sollbild. Alle gezeigten Belegdaten sind erfundene Übungsdaten.</p>
   </header>
 
   <section aria-labelledby="architecture">
     <h2 id="architecture">So hängen die Bausteine zusammen</h2>
     <figure>
       <ol class="flow" aria-label="Vier Hauptbausteine und ein angeschlossenes Chat-Modell">
-        <li class="step current" aria-current="step">
-          <span class="here">Hier arbeiten wir als Nächstes</span>
-          <p class="number">1 · Eingang</p>
+        <li class="step">
+          <p class="number">1 · Eingang · ✓ getestet am 31.12.26</p>
           <h3>PDF hochladen</h3>
           <p class="node">n8n Form Trigger</p>
           <p>Du wählst genau die Datei <code>LS_A_26091.pdf</code>. Der Upload startet den Test.</p>
         </li>
-        <li class="step">
+        <li class="step current" aria-current="step">
+          <span class="here">Hier arbeiten wir jetzt</span>
           <p class="number">2 · Text</p>
           <h3>PDF-Text auslesen</h3>
           <p class="node">Extract From File</p>
-          <p>Die dokumentierte Operation heißt <code>Extract From PDF</code>. Aus der Datei wird lesbarer Text.</p>
+          <p>Die dokumentierte Operation heißt <code>Extract From PDF</code>. Aus der Datei wird lesbarer Text. Im Feld <code>Input Binary Field</code> steht, wie die Datei heißt: <code>Lieferschein</code>.</p>
         </li>
         <li class="step">
           <p class="number">3 · Verarbeitung</p>
@@ -141,7 +141,7 @@ Menge: 300 Stück</pre>
 
   <section class="next" aria-labelledby="next">
     <h2 id="next">Der nächste kleine Schritt</h2>
-    <p>Dein n8n läuft. Lege jetzt im Browser dein Konto an. Danach bauen wir den PDF-Eingang. Du klickst und testest selbst.</p>
+    <p>Die Datei ist bei n8n angekommen. Als Nächstes baust du den Baustein, der den Text ausliest.</p>
   </section>
 
   <footer>
