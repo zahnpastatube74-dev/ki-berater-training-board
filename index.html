@@ -53,7 +53,7 @@
     <p class="eyebrow">Sprint 1 · Normalfall</p>
     <h1>Ein Lieferschein.<br>Eine Zeile in der Tabelle.</h1>
     <p class="goal">Ziel: n8n liest einen Lieferschein und legt seine Angaben als eine prüfbare Tabellenzeile an.</p>
-    <p class="note">Getestet ist bisher nur der PDF-Eingang. Alles danach ist Sollbild. Alle gezeigten Belegdaten sind erfundene Übungsdaten.</p>
+    <p class="note">Der Ablauf wird gerade neu aufgebaut. Alles hier ist Sollbild. Alle gezeigten Belegdaten sind erfundene Übungsdaten.</p>
   </header>
 
   <section aria-labelledby="architecture">
@@ -61,14 +61,14 @@
     <p class="note">Ein <strong>Node</strong> ist ein Baustein in n8n mit genau einer Aufgabe. Beispiel: Der erste nimmt nur die Datei an.</p>
     <figure>
       <ol class="flow" aria-label="Vier Hauptbausteine und ein angeschlossenes Chat-Modell">
-        <li class="step">
-          <p class="number">1 · Eingang · ✓ getestet am 31.12.26</p>
+        <li class="step current" aria-current="step">
+          <span class="here">Hier arbeiten wir jetzt: Neuaufbau</span>
+          <p class="number">1 · Eingang</p>
           <h3>PDF hochladen</h3>
           <p class="node">n8n Form Trigger</p>
-          <p>Du wählst genau die Datei <code>LS_A_26091.pdf</code>. Der Upload startet den Test.</p>
+          <p>Dein Name dafür: <code>PDF hochladen</code>. Ein Feld <code>Lieferschein</code> vom Typ <code>File</code>. Der Upload von <code>LS_A_26091.pdf</code> startet den Test.</p>
         </li>
-        <li class="step current" aria-current="step">
-          <span class="here">Hier arbeiten wir jetzt</span>
+        <li class="step">
           <p class="number">2 · Text</p>
           <h3>PDF-Text auslesen</h3>
           <p class="node">Extract From File</p>
@@ -152,7 +152,7 @@ Menge: 300 Stück</pre>
 
   <section class="next" aria-labelledby="next">
     <h2 id="next">Der nächste kleine Schritt</h2>
-    <p>Baue <code>PDF-Text auslesen</code>, führe ihn aus und sieh nach, ob unter <code>OUTPUT</code> der Text des Lieferscheins steht.</p>
+    <p>Lege einen neuen Ablauf <code>Lieferschein in Tabelle</code> an und baue den PDF-Eingang.</p>
   </section>
 
   <footer>
