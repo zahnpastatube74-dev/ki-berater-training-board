@@ -67,19 +67,19 @@
           <p class="node">n8n Form Trigger</p>
           <p>Dein Name dafür: <code>PDF hochladen</code>. Ein Feld <code>Lieferschein</code> vom Typ <code>File</code>. Nur eine Datei, nur <code>.pdf</code>, Pflichtfeld. Der Upload von <code>LS_A_26091.pdf</code> hat geklappt.</p>
         </li>
-        <li class="step current" aria-current="step">
-          <span class="here">Hier arbeiten wir jetzt</span>
-          <p class="number">2 · Text</p>
+        <li class="step">
+          <p class="number">2 · Text · ✓ läuft</p>
           <h3>PDF-Text auslesen</h3>
           <p class="node">Extract From File</p>
           <p>Dein Name dafür: <code>PDF-Text auslesen</code>. Operation <code>Extract From PDF</code>, Feld <code>Input Binary Field</code> = <code>Lieferschein</code>.</p>
           <p><strong>Binary Field</strong> ist der Name, unter dem n8n die Datei weiterreicht. Beispiel: Dein PDF heißt dort <code>Lieferschein</code>, nicht <code>data</code>.</p>
         </li>
-        <li class="step">
+        <li class="step current" aria-current="step">
+          <span class="here">Hier arbeiten wir jetzt</span>
           <p class="number">3 · Verarbeitung</p>
           <h3>Felder zuordnen</h3>
           <p class="node">Information Extractor</p>
-          <p>Die KI ordnet Nummer, Datum, Artikel und Menge den vorgesehenen Feldern zu.</p>
+          <p>Die KI ordnet Nummer, Datum, Artikel und Menge den vorgesehenen Feldern zu. Beispiel: Aus dem Satz <code>Menge: 300 Stück</code> wird <code>menge</code> = 300 und <code>einheit</code> = Stück.</p>
           <div class="model"><strong>5. Baustein: Chat-Modell</strong><br>Seitlich angeschlossen. Dafür braucht n8n meist einen <strong>API-Schlüssel</strong>: eine Art Passwort, mit dem ein Programm einen KI-Dienst nutzt, abgerechnet nach Verbrauch. Beispiel: ein Lieferschein = eine Anfrage. Anbieter: Anthropic, Modell: Claude Haiku 5.5.</div>
         </li>
         <li class="step">
@@ -153,7 +153,7 @@ Menge: 300 Stück</pre>
 
   <section class="next" aria-labelledby="next">
     <h2 id="next">Der nächste kleine Schritt</h2>
-    <p>Hänge <code>Extract From File</code> an den PDF-Eingang und lies den Text aus.</p>
+    <p>Hänge den <code>Information Extractor</code> an <code>PDF-Text auslesen</code>.</p>
   </section>
 
   <footer>
